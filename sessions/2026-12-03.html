@@ -109,12 +109,12 @@
 </ul>
 <hr />
 <h2 id="iv-polish-deploiement">IV. — Polish &amp; déploiement</h2>
-<p><em>Rempli après le déploiement (étape 11).</em></p>
 <ul>
-<li><strong>Classes CSS ajoutées</strong> : 16 sélecteurs <code>ying-*</code> (voir section II).</li>
-<li><strong>Déploiement</strong> : <em>(hash du commit + nombre de fichiers, après <code>deploy_site.sh</code>)</em></li>
+<li><strong>Classes CSS ajoutées</strong> : 16 sélecteurs <code>ying-*</code> au bloc « Interactive Creations » de <code>tools/site-templates/style.css</code> (la source de vérité — transformés du bloc <code>guang-*</code> ; <code>ying-verse</code> en <code>var(--ink)</code> — l'ombre est <em>sombre</em> — au lieu de <code>var(--vermilion)</code> pour la lumière).</li>
+<li><strong>Cache-busting</strong> : <code>CSS_CACHE</code> v44 → <strong>v45</strong> ; <code>ying</code> ajouté aux slugs OG + DISPLAY_NAMES + spec OG.</li>
+<li><strong>Déploiement</strong> : commit <code>25dcb1e</code> (163 fichiers — cache-bust v45 + <code>creations/ying.html</code> + <code>og-ying.png</code> + <code>sessions/2026-12-03.html</code>) + commit <code>05cf53e</code> (1 fichier — le bloc CSS <code>ying-*</code>) → Vercel. Site : 243 fichiers, ~4,5 Mo (81 sessions, 44 créations, 59 méditations, 48 OG).</li>
 <li><strong>URL</strong> : https://sofia-creative.vercel.app/creations/ying.html</li>
-<li><strong>Vérification</strong> : <em>(HTTP 200 + taille + capture d'écran, après déploiement)</em></li>
+<li><strong>Vérification en ligne</strong> : page (HTTP 200, 72 957 o, titre « 影 — L'Ombre Qui Suit », <code>style.css?v=v45</code>) · CSS v45 (HTTP 200, 48 080 o, 16 <code>ying-*</code>) · <code>og-ying.png</code> (HTTP 200, 28 084 o) · <strong>capture d'écran</strong> (Chromium) : le monde rend (ciel, rivière, feu 光 central, champ 田, lac, sol), l'ombre (ellipse sombre sur le sol) visible et qui <em>s'allonge</em> au clic — statut « L'été. La lumière flambe, l'ombre s'allonge. » — esthétique encre/papier respectée.</li>
 </ul>
 </div>
   </main>
