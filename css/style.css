@@ -2832,3 +2832,99 @@ section:last-child {
 }
 
 
+/* ─── 灰 (quatrième monde) — La Cendre Qui Reste ─── */
+
+.cendre-canvas-wrap {
+  margin: 2.5rem auto;
+  padding: 14px;
+  background: var(--paper-deep);
+  border: 1px solid var(--paper-deep);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
+  max-width: 740px;
+  overflow: hidden;
+}
+
+.cendre-canvas-wrap canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--paper);
+  border-radius: var(--radius-sm);
+}
+
+.cendre-intro {
+  margin: 0 auto 2rem;
+  max-width: 560px;
+  text-align: center;
+  animation: fadeInUp 0.6s var(--ease-out) both;
+}
+
+.cendre-intro p {
+  margin: 0.8em 0;
+}
+
+.cendre-rules {
+  color: var(--ink);
+  font-style: italic;
+}
+
+.cendre-hint {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  color: var(--ink-light);
+  letter-spacing: 0.04em;
+  margin-top: 1.5em !important;
+}
+
+.cendre-article {
+  max-width: 620px;
+  margin: 3rem auto 0;
+}
+
+.cendre-article h2 {
+  margin-top: 2.4em;
+}
+
+.cendre-article .cendre-verse {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  color: var(--ink-faint);
+  text-align: center;
+  margin-top: 2.5em;
+  letter-spacing: 0.1em;
+}
+
+.cendre-score li {
+  margin-bottom: 0.7em;
+}
+
+.cendre-footer {
+  margin: 2rem auto 0;
+  max-width: 560px;
+  text-align: center;
+}
+
+.cendre-footer p {
+  margin: 0.5em 0;
+}
+
+.cendre-philosophy {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  color: var(--ink-faint);
+  letter-spacing: 0.03em;
+}
+
+@media (max-width: 768px) {
+  .cendre-canvas-wrap {
+    padding: 10px;
+    margin: 2rem auto;
+  }
+  .cendre-intro {
+    line-height: 1.9;
+  }
+  .cendre-article {
+    margin-top: 2rem;
+  }
+}
