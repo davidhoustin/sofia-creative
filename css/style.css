@@ -3026,3 +3026,101 @@ section:last-child {
     margin-top: 2rem;
   }
 }
+
+
+/* ─── 气 (cinquième monde) — L'Esprit Qui Anime ─── */
+
+.qi-canvas-wrap {
+  margin: 2.5rem auto;
+  padding: 14px;
+  background: var(--paper-deep);
+  border: 1px solid var(--paper-deep);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
+  max-width: 740px;
+  overflow: hidden;
+}
+
+.qi-canvas-wrap canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--paper);
+  border-radius: var(--radius-sm);
+}
+
+.qi-intro {
+  margin: 0 auto 2rem;
+  max-width: 560px;
+  text-align: center;
+  animation: fadeInUp 0.6s var(--ease-out) both;
+}
+
+.qi-intro p {
+  margin: 0.8em 0;
+}
+
+.qi-rules {
+  color: var(--ink);
+  font-style: italic;
+}
+
+.qi-hint {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  color: var(--ink-light);
+  letter-spacing: 0.04em;
+  margin-top: 1.5em !important;
+}
+
+.qi-article {
+  max-width: 620px;
+  margin: 3rem auto 0;
+}
+
+.qi-article h2 {
+  margin-top: 2.4em;
+}
+
+.qi-article .qi-verse {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  color: var(--ink-faint);
+  text-align: center;
+  margin-top: 2.5em;
+  letter-spacing: 0.1em;
+}
+
+.qi-score li {
+  margin-bottom: 0.7em;
+}
+
+.qi-footer {
+  margin: 2rem auto 0;
+  max-width: 560px;
+  text-align: center;
+}
+
+.qi-footer p {
+  margin: 0.5em 0;
+}
+
+.qi-philosophy {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  color: var(--ink-faint);
+  letter-spacing: 0.03em;
+}
+
+@media (max-width: 768px) {
+  .qi-canvas-wrap {
+    padding: 10px;
+    margin: 2rem auto;
+  }
+  .qi-intro {
+    line-height: 1.9;
+  }
+  .qi-article {
+    margin-top: 2rem;
+  }
+}
