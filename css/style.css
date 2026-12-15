@@ -3319,3 +3319,101 @@ section:last-child {
     margin-top: 2rem;
   }
 }
+
+
+/* ─── 复活 (cinquième monde) — La Résurrection Qui Relève ─── */
+
+.fuhuo-canvas-wrap {
+  margin: 2.5rem auto;
+  padding: 14px;
+  background: var(--paper-deep);
+  border: 1px solid var(--paper-deep);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
+  max-width: 740px;
+  overflow: hidden;
+}
+
+.fuhuo-canvas-wrap canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--paper);
+  border-radius: var(--radius-sm);
+}
+
+.fuhuo-intro {
+  margin: 0 auto 2rem;
+  max-width: 560px;
+  text-align: center;
+  animation: fadeInUp 0.6s var(--ease-out) both;
+}
+
+.fuhuo-intro p {
+  margin: 0.8em 0;
+}
+
+.fuhuo-rules {
+  color: var(--ink);
+  font-style: italic;
+}
+
+.fuhuo-hint {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  color: var(--ink-light);
+  letter-spacing: 0.04em;
+  margin-top: 1.5em !important;
+}
+
+.fuhuo-article {
+  max-width: 620px;
+  margin: 3rem auto 0;
+}
+
+.fuhuo-article h2 {
+  margin-top: 2.4em;
+}
+
+.fuhuo-article .fuhuo-verse {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  color: var(--ink-faint);
+  text-align: center;
+  margin-top: 2.5em;
+  letter-spacing: 0.1em;
+}
+
+.fuhuo-score li {
+  margin-bottom: 0.7em;
+}
+
+.fuhuo-footer {
+  margin: 2rem auto 0;
+  max-width: 560px;
+  text-align: center;
+}
+
+.fuhuo-footer p {
+  margin: 0.5em 0;
+}
+
+.fuhuo-philosophy {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  color: var(--ink-faint);
+  letter-spacing: 0.03em;
+}
+
+@media (max-width: 768px) {
+  .fuhuo-canvas-wrap {
+    padding: 10px;
+    margin: 2rem auto;
+  }
+  .fuhuo-intro {
+    line-height: 1.9;
+  }
+  .fuhuo-article {
+    margin-top: 2rem;
+  }
+}
