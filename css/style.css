@@ -3417,3 +3417,103 @@ section:last-child {
     margin-top: 2rem;
   }
 }
+
+
+/* ─── 神 (sixième monde) — Le Divin Qui Se Rapproche ─── */
+/* The sixth world is a dark sanctuary — the canvas wrap goes dark (a temple at
+   night) while the article text keeps the paper/ink aesthetic. */
+
+.shen-canvas-wrap {
+  margin: 2.5rem auto;
+  padding: 14px;
+  background: #1c1714;
+  border: 1px solid rgba(201, 164, 92, 0.35);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-lg);
+  max-width: 740px;
+  overflow: hidden;
+}
+
+.shen-canvas-wrap canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #14100c;
+  border-radius: var(--radius-sm);
+}
+
+.shen-intro {
+  margin: 0 auto 2rem;
+  max-width: 560px;
+  text-align: center;
+  animation: fadeInUp 0.6s var(--ease-out) both;
+}
+
+.shen-intro p {
+  margin: 0.8em 0;
+}
+
+.shen-rules {
+  color: var(--ink);
+  font-style: italic;
+}
+
+.shen-hint {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  color: var(--ink-light);
+  letter-spacing: 0.04em;
+  margin-top: 1.5em !important;
+}
+
+.shen-article {
+  max-width: 620px;
+  margin: 3rem auto 0;
+}
+
+.shen-article h2 {
+  margin-top: 2.4em;
+}
+
+.shen-article .shen-verse {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  color: var(--ink-faint);
+  text-align: center;
+  margin-top: 2.5em;
+  letter-spacing: 0.1em;
+}
+
+.shen-score li {
+  margin-bottom: 0.7em;
+}
+
+.shen-footer {
+  margin: 2rem auto 0;
+  max-width: 560px;
+  text-align: center;
+}
+
+.shen-footer p {
+  margin: 0.5em 0;
+}
+
+.shen-philosophy {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  color: var(--ink-faint);
+  letter-spacing: 0.03em;
+}
+
+@media (max-width: 768px) {
+  .shen-canvas-wrap {
+    padding: 10px;
+    margin: 2rem auto;
+  }
+  .shen-intro {
+    line-height: 1.9;
+  }
+  .shen-article {
+    margin-top: 2rem;
+  }
+}
