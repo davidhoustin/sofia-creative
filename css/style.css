@@ -3517,3 +3517,103 @@ section:last-child {
     margin-top: 2rem;
   }
 }
+
+
+/* ─── 灵 (sixième monde) — L'Âme Qui Descend ─── */
+/* The sixth world is a dark sanctuary — the canvas wrap goes dark (a temple at
+   night) while the article text keeps the paper/ink aesthetic. */
+
+.ling-canvas-wrap {
+  margin: 2.5rem auto;
+  padding: 14px;
+  background: #1c1714;
+  border: 1px solid rgba(201, 164, 92, 0.35);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-lg);
+  max-width: 740px;
+  overflow: hidden;
+}
+
+.ling-canvas-wrap canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #14100c;
+  border-radius: var(--radius-sm);
+}
+
+.ling-intro {
+  margin: 0 auto 2rem;
+  max-width: 560px;
+  text-align: center;
+  animation: fadeInUp 0.6s var(--ease-out) both;
+}
+
+.ling-intro p {
+  margin: 0.8em 0;
+}
+
+.ling-rules {
+  color: var(--ink);
+  font-style: italic;
+}
+
+.ling-hint {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  color: var(--ink-light);
+  letter-spacing: 0.04em;
+  margin-top: 1.5em !important;
+}
+
+.ling-article {
+  max-width: 620px;
+  margin: 3rem auto 0;
+}
+
+.ling-article h2 {
+  margin-top: 2.4em;
+}
+
+.ling-article .ling-verse {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  color: var(--ink-faint);
+  text-align: center;
+  margin-top: 2.5em;
+  letter-spacing: 0.1em;
+}
+
+.ling-score li {
+  margin-bottom: 0.7em;
+}
+
+.ling-footer {
+  margin: 2rem auto 0;
+  max-width: 560px;
+  text-align: center;
+}
+
+.ling-footer p {
+  margin: 0.5em 0;
+}
+
+.ling-philosophy {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  color: var(--ink-faint);
+  letter-spacing: 0.03em;
+}
+
+@media (max-width: 768px) {
+  .ling-canvas-wrap {
+    padding: 10px;
+    margin: 2rem auto;
+  }
+  .ling-intro {
+    line-height: 1.9;
+  }
+  .ling-article {
+    margin-top: 2rem;
+  }
+}
