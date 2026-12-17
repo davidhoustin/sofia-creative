@@ -481,6 +481,7 @@
   });
 
   function updateStatus() {
+    if (finished) return;
     if (soulDepth < 0.1) {
       status.textContent = "L'âme du sixième monde. L'homme est dans le sanctuaire. Il attend.";
     } else if (soulDepth < 0.4) {

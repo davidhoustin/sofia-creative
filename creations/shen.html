@@ -457,6 +457,7 @@
   });
 
   function updateStatus() {
+    if (finished) return;
     if (divDepth < 0.1) {
       status.textContent = "Le divin du sixième monde. Il est loin. Le sanctuaire attend.";
     } else if (divDepth < 0.5) {
