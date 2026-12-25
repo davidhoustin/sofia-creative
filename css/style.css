@@ -4338,3 +4338,104 @@ section:last-child {
     margin-top: 2rem;
   }
 }
+
+.mu2-intro {
+  margin: 0 auto 2rem;
+  max-width: 560px;
+  text-align: center;
+  animation: fadeInUp 0.6s var(--ease-out) both;
+}
+
+.mu2-intro p {
+  margin: 0.8em 0;
+}
+
+.mu2-rules {
+  color: var(--ink);
+  font-style: italic;
+}
+
+.mu2-hint {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  color: var(--ink-light);
+  letter-spacing: 0.04em;
+  margin-top: 1.5em !important;
+}
+
+.mu2-canvas-wrap {
+  margin: 2.5rem auto;
+  padding: 14px;
+  background: #141821;
+  border: 1px solid rgba(201, 164, 92, 0.35);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-lg);
+  max-width: 740px;
+  overflow: hidden;
+}
+
+.mu2-canvas-wrap canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: calc(var(--radius) - 6px);
+  cursor: pointer;
+  touch-action: none;
+}
+
+.mu2-canvas-wrap canvas:focus {
+  outline: 2px solid rgba(201, 164, 92, 0.6);
+  outline-offset: 2px;
+}
+
+.mu2-article {
+  max-width: 620px;
+  margin: 3rem auto 0;
+}
+
+.mu2-article h2 {
+  margin-top: 2.4em;
+}
+
+.mu2-article .mu2-verse {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  color: var(--ink-faint);
+  text-align: center;
+  margin-top: 2.5em;
+  letter-spacing: 0.1em;
+}
+
+.mu2-score li {
+  margin-bottom: 0.7em;
+}
+
+.mu2-footer {
+  margin: 2rem auto 0;
+  max-width: 560px;
+  text-align: center;
+}
+
+.mu2-footer p {
+  margin: 0.5em 0;
+}
+
+.mu2-philosophy {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  color: var(--ink-faint);
+  letter-spacing: 0.03em;
+}
+
+@media (max-width: 768px) {
+  .mu2-canvas-wrap {
+    padding: 10px;
+    margin: 2rem auto;
+  }
+  .mu2-intro {
+    line-height: 1.9;
+  }
+  .mu2-article {
+    margin-top: 2rem;
+  }
+}
