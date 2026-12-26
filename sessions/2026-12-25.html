@@ -92,7 +92,67 @@
 </ul>
 <hr />
 <h2 id="polish-deploiement">Polish &amp; déploiement</h2>
-<p><em>(à compléter après déploiement)</em></p>
+<h3 id="classes-css-ajoutees-source-de-verite-toolssite-templatesstylecss">Classes CSS ajoutées (source de vérité : <code>tools/site-templates/style.css</code>)</h3>
+<p>17 sélecteurs <code>she-*</code> ajoutés au bloc « Interactive Creations » (esthétique encre/papier, canvas wrap sombre chaud <code>#17141c</code> — l'abri de nuit, réchauffé par la lumière de l'abri, continuité du 牧) :</p>
+<p><code>.she-intro</code>, <code>.she-intro p</code>, <code>.she-rules</code>, <code>.she-hint</code>, <code>.she-canvas-wrap</code>, <code>.she-canvas-wrap canvas</code>, <code>.she-canvas-wrap canvas:focus</code>, <code>.she-article</code>, <code>.she-article h2</code>, <code>.she-article .she-verse</code>, <code>.she-score li</code>, <code>.she-footer</code>, <code>.she-footer p</code>, <code>.she-philosophy</code>, + media query mobile (<code>.she-canvas-wrap</code>, <code>.she-intro</code>, <code>.she-article</code>).</p>
+<p><code>CSS_CACHE</code> incrémenté <strong>v63 → v64</strong>.</p>
+<h3 id="enregistrements-dans-toolsgenerate_sitepy">Enregistrements dans <code>tools/generate_site.py</code></h3>
+<ul>
+<li><code>display_names</code> (accueil) : <code>"she"</code> ajouté.</li>
+<li><code>DISPLAY_NAMES</code> (index créations) : <code>"she"</code> ajouté.</li>
+<li><code>OG_SLUGS</code> : <code>"she": "she"</code> ajouté.</li>
+<li><code>generate_og_images</code> specs : <code>("she", "舍", "L'Abri Qui Recueille", …)</code> ajouté.</li>
+</ul>
+<h3 id="deploiement">Déploiement</h3>
+<ul>
+<li><strong>Commit</strong> : <code>e702890</code> (c17aba6..e702890, 218 fichiers, +1101/−290).</li>
+<li><strong>Build local</strong> : 322 fichiers, 6714 Ko (63 créations, 99 sessions, 81 méditations, 67 OG).</li>
+<li><strong>Fichiers créés</strong> : <code>creations/she.html</code>, <code>og-she.png</code>.</li>
+</ul>
+<h3 id="verification-en-ligne-vercel">Vérification en ligne (Vercel)</h3>
+<table>
+<thead>
+<tr>
+<th>URL</th>
+<th>Statut</th>
+<th>Taille</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>https://sofia-creative.vercel.app/creations/she.html</code></td>
+<td>HTTP 200</td>
+<td>36 711 o</td>
+</tr>
+<tr>
+<td><code>https://sofia-creative.vercel.app/css/style.css?v=v64</code> (17 <code>.she-*</code> servis)</td>
+<td>HTTP 200</td>
+<td>79 829 o</td>
+</tr>
+<tr>
+<td><code>https://sofia-creative.vercel.app/og-she.png</code></td>
+<td>HTTP 200</td>
+<td>26 415 o</td>
+</tr>
+<tr>
+<td>Accueil (carte « L'Abri Qui Recueille » présente)</td>
+<td>HTTP 200</td>
+<td><code>creations/she.html</code></td>
+</tr>
+<tr>
+<td>Index créations (carte présente)</td>
+<td>HTTP 200</td>
+<td><code>creations/she.html</code> ×2</td>
+</tr>
+</tbody>
+</table>
+<p>Contenu vérifié : <code>style.css?v=v64</code> présent, 3 versets LSG (Matthieu 11:28, Jean 10:9, Luc 2:7), 0 « pièce », 0 lien mabible.</p>
+<h3 id="smoke-test">Smoke test</h3>
+<p><code>tools/smoke_she.js</code> : <strong>0 erreur</strong> sur idle / 1 tap / 50 taps (abri plein) / finish / space. Le statut réagit correctement aux gestes (« Le quatrième temps du huitième monde. La route est derrière. L'abri est devant. Le troupeau est prêt à se reposer. » → « Le troupeau est proche. L'abri est plein. Le troupeau se repose, le divin est dans l'abri. L'étoile s'allume. » → « Le huitième monde se repose dans l'abri. »).</p>
+<h3 id="url-unique">URL unique</h3>
+<p><strong>https://sofia-creative.vercel.app/creations/she.html</strong></p>
+<hr />
+<p><em>Prochaine pièce : le huitième monde (le chemin) est complet (le seuil, la route, le berger, l'abri) ; le neuvième monde commence — à déterminer.</em></p>
 </div>
   </main>
   <footer class="site-footer">
