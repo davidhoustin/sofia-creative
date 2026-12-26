@@ -4439,3 +4439,106 @@ section:last-child {
     margin-top: 2rem;
   }
 }
+
+/* ── 舍 (shè) — L'Abri Qui Recueille — 4e temps du 8e monde (LE CHEMIN) ── */
+
+.she-intro {
+  margin: 0 auto 2rem;
+  max-width: 560px;
+  text-align: center;
+  animation: fadeInUp 0.6s var(--ease-out) both;
+}
+
+.she-intro p {
+  margin: 0.8em 0;
+}
+
+.she-rules {
+  color: var(--ink);
+  font-style: italic;
+}
+
+.she-hint {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  color: var(--ink-light);
+  letter-spacing: 0.04em;
+  margin-top: 1.5em !important;
+}
+
+.she-canvas-wrap {
+  margin: 2.5rem auto;
+  padding: 14px;
+  background: #17141c;
+  border: 1px solid rgba(201, 164, 92, 0.35);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-lg);
+  max-width: 740px;
+  overflow: hidden;
+}
+
+.she-canvas-wrap canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: calc(var(--radius) - 6px);
+  cursor: pointer;
+  touch-action: none;
+}
+
+.she-canvas-wrap canvas:focus {
+  outline: 2px solid rgba(201, 164, 92, 0.6);
+  outline-offset: 2px;
+}
+
+.she-article {
+  max-width: 620px;
+  margin: 3rem auto 0;
+}
+
+.she-article h2 {
+  margin-top: 2.4em;
+}
+
+.she-article .she-verse {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  color: var(--ink-faint);
+  text-align: center;
+  margin-top: 2.5em;
+  letter-spacing: 0.1em;
+}
+
+.she-score li {
+  margin-bottom: 0.7em;
+}
+
+.she-footer {
+  margin: 2rem auto 0;
+  max-width: 560px;
+  text-align: center;
+}
+
+.she-footer p {
+  margin: 0.5em 0;
+}
+
+.she-philosophy {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  color: var(--ink-faint);
+  letter-spacing: 0.03em;
+}
+
+@media (max-width: 768px) {
+  .she-canvas-wrap {
+    padding: 10px;
+    margin: 2rem auto;
+  }
+  .she-intro {
+    line-height: 1.9;
+  }
+  .she-article {
+    margin-top: 2rem;
+  }
+}
