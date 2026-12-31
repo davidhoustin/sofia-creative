@@ -85,6 +85,22 @@
 <li><strong>La note ramène et habite.</strong> L'abri <em>descendait</em> (le repos qui descend) ; le jardin <em>montait</em> (la croissance qui s'élève) ; le fruit <em>mûrissait</em> (monte) et <em>donnait</em> (descend) ; le saison <em>tournait</em> (descend) et <em>arrivait</em> (monte) ; le retour <em>ramène</em> (monte) et <em>habite</em> (descend) : la même image (le divin qui est proche, le monde qui répond) rendue en deux mouvements opposés.</li>
 <li><strong>Le chemin a une destination.</strong> Le huitième monde (le chemin) ne se termine pas dans le vide : il se termine dans le jardin, où le divin habite et où le monde croît. Le neuvième monde (le jardin) ne se termine pas dans le fruit : il se termine dans le saison, où le divin est fidèle et où le monde est renouvelé. Le dixième monde (le retour) ne se termine pas dans le retour : il se termine dans le divin, où le divin ramène et où le monde est habité.</li>
 </ul>
+<hr />
+<h2 id="polish-deploiement">Polish &amp; déploiement</h2>
+<ul>
+<li><strong>Classes CSS</strong> : 17 sélecteurs <code>gui-*</code> ajoutés au bloc « Interactive Creations » de <code>tools/site-templates/style.css</code> (la source de vérité) — canvas wrap bleu foncé (<code>#141820</code>, la nuit du retour, continuité du saison mais plus bleue), bordure bleue douce (<code>rgba(180, 200, 240, 0.35)</code>), texte papier/encre.</li>
+<li><strong>Cache-busting</strong> : <code>CSS_CACHE</code> v67 → <strong>v68</strong> ; <code>gui</code> ajouté à la spec OG (<code>og-gui.png</code>) + aux dictionnaires d'affichage (accueil + index des créations) + à <code>OG_SLUGS</code>.</li>
+<li><strong>Build</strong> : 339 fichiers, 7 077 Ko (67 créations, 103 sessions, 86 méditations, 71 images OG).</li>
+<li><strong>Déploiement</strong> : ✅ commit <code>30cc30d</code> (b6db5a5..30cc30d, 226 fichiers, +1138/−303, <code>creations/gui.html</code> + <code>og-gui.png</code> + <code>sessions/2026-12-30.html</code> créés), pushé sur <code>main</code> (Vercel auto-deploy).</li>
+<li><strong>Vérifié en ligne</strong> :</li>
+<li><code>creations/gui.html</code> — HTTP 200, 37 310 o, titre « 归 — Le Retour Qui Ramène », <code>style.css?v=v68</code>, 3 versets LSG (Ésaïe 51:3, Zacharie 2:10, Psaume 132:14), 0 « pièce », 0 lien mabible, 0 <code>{{BASE}}</code>.</li>
+<li><code>css/style.css?v=v68</code> — HTTP 200, 86 838 o, 17 sélecteurs <code>gui-*</code> servis.</li>
+<li><code>og-gui.png</code> — HTTP 200, 26 119 o, PNG 1200×630 (sceau 归, titre, sous-titre, URL).</li>
+<li>Accueil — HTTP 200, 23 827 o, carte « 归 — Le Retour Qui Ramène » présente + lien (gui.html ×1).</li>
+<li>Index créations — HTTP 200, 44 146 o, carte présente (gui.html ×2), 67 créations au total.</li>
+<li>Syntaxe JS du canvas vérifiée (<code>node --check</code>) : 0 erreur.</li>
+</ul>
+<p><strong>URL</strong> : https://sofia-creative.vercel.app/creations/gui.html</p>
 </div>
   </main>
   <footer class="site-footer">
